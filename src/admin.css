@@ -1,0 +1,381 @@
+.admin-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-heading h1 {
+  margin: 0 0 .4rem;
+  color: #182721;
+  font-size: clamp(1.65rem, 3vw, 2.15rem);
+  font-weight: 750;
+  letter-spacing: -.04em;
+  line-height: 1.2;
+}
+
+.admin-heading p {
+  margin: 0;
+  color: #58675f;
+}
+
+.admin-panel {
+  overflow: hidden;
+}
+
+.admin-toolbar,
+.admin-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+}
+
+.admin-toolbar {
+  justify-content: space-between;
+  padding: 1.15rem 1.25rem;
+}
+
+.admin-toolbar h2 {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  margin: 0;
+  color: #263831;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.admin-count {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 1.65rem;
+  min-height: 1.65rem;
+  border-radius: 99px;
+  padding: .15rem .4rem;
+  color: #376450;
+  background: #edf5f0;
+  font-size: .875rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.admin-search {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.55rem;
+  padding: 0 .75rem;
+  border: 1px solid #dae6df;
+  border-radius: .55rem;
+  color: #567065;
+  background: #fff;
+}
+
+.admin-search:focus-within {
+  border-color: #2b8466;
+  box-shadow: 0 0 0 2px #2b84662b;
+}
+
+.admin-search input {
+  width: 10rem;
+  min-width: 0;
+  padding: .35rem 0;
+  border: 0;
+  outline: 0;
+  color: #263831;
+  background: transparent;
+  font: inherit;
+  font-size: .875rem;
+}
+
+.admin-filter {
+  appearance: none;
+  min-height: 2.55rem;
+  padding: 0 2.1rem 0 .65rem;
+  border: 1px solid #dae6df;
+  border-radius: .55rem;
+  color: #384e43;
+  background: #fff url("data:image/svg+xml,%3Csvg viewBox='0 0 16 16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23567065' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right .55rem center / 1rem 1rem;
+  font: inherit;
+  font-size: .875rem;
+}
+
+.admin-empty {
+  display: grid;
+  justify-items: center;
+  gap: .7rem;
+  padding: 2.75rem 1rem;
+  color: #58675f;
+  text-align: center;
+}
+
+.admin-empty p {
+  margin: 0;
+}
+
+.admin-empty-icon,
+.admin-note-icon {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: .7rem;
+  color: #287556;
+  background: #e8f4ed;
+}
+
+.admin-table {
+  width: 100%;
+  min-width: 43rem;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: .85rem 1.25rem;
+  text-align: start;
+  vertical-align: middle;
+}
+
+.admin-table th {
+  color: #52695d;
+  background: #f4f8f6;
+  font-size: .875rem;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.admin-table td {
+  border-top: 1px solid #edf1ee;
+  color: #435a4e;
+  font-size: .875rem;
+}
+
+.admin-table strong {
+  color: #253b31;
+}
+
+.admin-table .admin-align-end {
+  text-align: end;
+}
+
+.admin-person,
+.admin-table-actions {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+}
+
+.admin-person > div {
+  display: grid;
+  gap: .15rem;
+}
+
+.admin-person > div > span {
+  color: #5f7368;
+  font-size: .8125rem;
+}
+
+.admin-avatar {
+  display: inline-grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  color: #1b694c;
+  background: #eaf4ee;
+  font-weight: 700;
+}
+
+.admin-file {
+  border-radius: .65rem;
+}
+
+.admin-scope {
+  display: block;
+  max-width: 19rem;
+  overflow-wrap: anywhere;
+}
+
+.admin-role,
+.admin-status {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  border-radius: 99px;
+  padding: .3rem .55rem;
+  color: #315946;
+  background: #eaf4ee;
+  font-size: .875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.admin-role-admin {
+  color: #255c46;
+  background: #e4f4eb;
+}
+
+.admin-role-staff {
+  color: #275b7b;
+  background: #e6f1f8;
+}
+
+.admin-role-teacher {
+  color: #5b487e;
+  background: #efeaf7;
+}
+
+.admin-role-student {
+  color: #745324;
+  background: #f8f0e1;
+}
+
+.admin-status > span {
+  width: .4rem;
+  height: .4rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.admin-status-good {
+  color: #216a4c;
+}
+
+.admin-status-off {
+  color: #8b5047;
+  background: #faefec;
+}
+
+.admin-table-actions {
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.admin-table-button {
+  flex: 0 0 auto;
+  padding: .45rem .65rem;
+  font-size: .875rem;
+  white-space: nowrap;
+}
+
+.admin-backup-status {
+  display: grid;
+  justify-items: start;
+  gap: .35rem;
+}
+
+.admin-backup-status time {
+  color: #5f7368;
+  font-size: .8125rem;
+  white-space: nowrap;
+}
+
+.admin-note {
+  display: flex;
+  align-items: flex-start;
+  gap: .85rem;
+  margin-bottom: 1.2rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid #d7e9df;
+  border-radius: .8rem;
+  color: #39594a;
+  background: #f1f9f4;
+}
+
+.admin-note strong {
+  color: #284638;
+}
+
+.admin-note p {
+  margin: .2rem 0 0;
+  color: #466657;
+  font-size: .875rem;
+}
+
+.admin-account-fields {
+  display: grid;
+  gap: .95rem;
+}
+
+.admin-account-fields [hidden] {
+  display: none;
+}
+
+.admin-scope-fields {
+  min-inline-size: 0;
+  margin: 0;
+  padding: .65rem .75rem .75rem;
+  border: 1px solid #d9e6df;
+  border-radius: .65rem;
+}
+
+.admin-scope-fields legend {
+  padding: 0 .3rem;
+  color: #243c31;
+  font-size: .875rem;
+  font-weight: 675;
+}
+
+.admin-help {
+  margin: 0 0 .6rem;
+  color: #516b5d;
+  font-size: .875rem;
+}
+
+.admin-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: .35rem .7rem;
+  max-height: 9rem;
+  overflow: auto;
+}
+
+.admin-choice {
+  display: flex;
+  align-items: baseline;
+  gap: .35rem;
+  color: #344e42;
+  font-size: .875rem;
+}
+
+.admin-choice input {
+  flex: 0 0 auto;
+  accent-color: #287556;
+}
+
+.admin-choice small {
+  color: #61786c;
+}
+
+.admin-nowrap {
+  white-space: nowrap;
+}
+
+.admin-verify-info {
+  margin-block: .45rem;
+}
+
+@media (max-width: 650px) {
+  .admin-toolbar {
+    padding: 1rem;
+  }
+
+  .admin-toolbar, .admin-filters {
+    align-items: stretch;
+  }
+
+  .admin-filters, .admin-search {
+    flex: 1 0 100%;
+  }
+
+  .admin-search input {
+    width: 100%;
+  }
+}

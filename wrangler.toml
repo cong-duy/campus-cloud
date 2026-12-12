@@ -1,0 +1,8 @@
+name = "quan-ly-sinh-vien-dh-thai-nguyen"
+main = "dist/server/index.js"
+compatibility_date = "2026-12-12"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "campus-cloud-db"
+database_id = "8cc73c23-6d02-410c-ad68-877ca053b8e0"
