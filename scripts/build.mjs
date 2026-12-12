@@ -1,4 +1,4 @@
-import { copyFileSync, cpSync, mkdirSync } from 'node:fs';
+import { cpSync } from 'node:fs';
 import { build } from 'esbuild';
 import { readAssets } from './assets.mjs';
 
@@ -20,8 +20,6 @@ await build({
   legalComments: 'none',
 });
 
-mkdirSync('dist/.openai', { recursive: true });
-copyFileSync('.openai/hosting.json', 'dist/.openai/hosting.json');
 cpSync('drizzle', 'dist/drizzle', { recursive: true });
 const { default: app } = await import('../dist/server/index.js');
 const response = await app.fetch(new Request('https://campus.example/'), {});
