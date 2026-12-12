@@ -4,6 +4,10 @@ Hệ thống quản lý và lưu trữ dữ liệu sinh viên trên nền tảng
 
 Ứng dụng sử dụng Cloudflare Workers và Cloudflare D1. Để biên dịch Worker, chạy `npm ci` và `npm run build`.
 
+## Chạy thử trên máy
+
+Cài dependencies bằng `npm ci`, sau đó chạy `npm run dev` và mở http://localhost:3000. Dữ liệu local được lưu trong `.local/campus.sqlite` và tách biệt với Cloudflare D1.
+
 ## Triển khai lên Cloudflare
 
 Ứng dụng sử dụng Cloudflare Workers và Cloudflare D1.
