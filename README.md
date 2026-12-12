@@ -2,15 +2,7 @@
 
 Hệ thống quản lý và lưu trữ dữ liệu sinh viên trên nền tảng điện toán đám mây tại Đại học Thái Nguyên.
 
-Cổng quản lý sinh viên sử dụng dữ liệu giả lập. Để chạy trên máy, cài Node.js 24 trở lên, mở terminal trong thư mục này rồi chạy:
-
-```sh
-npm run dev
-```
-
-Mở http://localhost:3000 và chọn vai trò trong mục **Tài khoản dùng thử**. Dữ liệu thử nghiệm được lưu trong `.local/campus.sqlite`. Bản trên máy có dữ liệu riêng.
-
-Để biên dịch Worker, chạy `npm ci` và `npm run build`.
+Ứng dụng sử dụng Cloudflare Workers và Cloudflare D1. Để biên dịch Worker, chạy `npm ci` và `npm run build`.
 
 ## Triển khai lên Cloudflare
 

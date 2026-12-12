@@ -1,4 +1,3 @@
-import { cpSync } from 'node:fs';
 import { build } from 'esbuild';
 import { readAssets } from './assets.mjs';
 
@@ -20,7 +19,6 @@ await build({
   legalComments: 'none',
 });
 
-cpSync('drizzle', 'dist/drizzle', { recursive: true });
 const { default: app } = await import('../dist/server/index.js');
 const response = await app.fetch(new Request('https://campus.example/'), {});
 if (response.status !== 200 || !(await response.text()).includes('Quản lý Sinh viên')) throw new Error('Generated Worker failed its HTML smoke check.');
